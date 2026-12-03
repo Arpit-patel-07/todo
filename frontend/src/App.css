@@ -1,0 +1,132 @@
+.todo-container {
+  max-width: 520px;
+  width: 100%;
+  margin: 48px auto;
+  padding: 24px;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  box-sizing: border-box;
+}
+
+.todo-container h1 {
+  margin: 0 0 20px;
+  font-size: 28px;
+  text-align: center;
+  color: var(--text-h);
+}
+
+.todo-form {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.todo-form input {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-size: 16px;
+  background: var(--bg);
+  color: var(--text-h);
+}
+
+button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  background: var(--accent);
+  color: #fff;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+button.secondary {
+  background: var(--border);
+  color: var(--text-h);
+}
+
+button.danger {
+  background: #dc2626;
+  color: #fff;
+}
+
+.error-msg {
+  color: #dc2626;
+  font-size: 14px;
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+.empty-msg {
+  text-align: center;
+  padding: 20px 0;
+  color: var(--text);
+}
+
+.todo-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg);
+}
+
+.todo-item.done .todo-title {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.todo-title {
+  flex: 1;
+  text-align: left;
+  color: var(--text-h);
+  cursor: pointer;
+  word-break: break-word;
+}
+
+.actions,
+.edit-group {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.edit-group {
+  flex: 1;
+}
+
+.edit-group input {
+  flex: 1;
+  padding: 6px 8px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-size: 14px;
+  background: var(--card-bg);
+  color: var(--text-h);
+}
+
+.summary {
+  margin-top: 16px;
+  font-size: 14px;
+  text-align: center;
+  color: var(--text);
+}
